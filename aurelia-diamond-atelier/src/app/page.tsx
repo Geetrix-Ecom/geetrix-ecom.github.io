@@ -172,7 +172,7 @@ export default function HomePage() {
                 playsInline
                 className="video-transparent w-full h-full object-cover"
               >
-                <source src="/videos/hero-diamond.mp4" type="video/mp4" />
+                <source src="./videos/hero-diamond.mp4" type="video/mp4" />
               </video>
             </div>
           </div>
@@ -225,7 +225,7 @@ export default function HomePage() {
                 playsInline
                 className="w-full h-full object-contain"
               >
-                <source src="/videos/showcase-1.webm" type="video/webm" />
+                <source src="./videos/showcase-1.webm" type="video/webm" />
               </video>
             </div>
           </div>
@@ -245,7 +245,7 @@ export default function HomePage() {
                 playsInline
                 className="w-full h-full object-contain"
               >
-                <source src="/videos/showcase-2.webm" type="video/webm" />
+                <source src="./videos/showcase-2.webm" type="video/webm" />
               </video>
             </div>
           </div>
@@ -283,7 +283,7 @@ export default function HomePage() {
             playsInline
             className="video-transparent w-full max-w-5xl h-full object-cover"
           >
-            <source src="/videos/craft-diamond.mp4" type="video/mp4" />
+            <source src="./videos/craft-diamond.mp4" type="video/mp4" />
           </video>
         </div>
 
