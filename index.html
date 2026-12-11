@@ -463,6 +463,42 @@
       transform: translateY(-4px);
       box-shadow: 0 20px 44px rgba(11, 28, 48, 0.12);
     }
+    .preview-box {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid rgba(11, 28, 48, 0.12);
+      box-shadow: 0 8px 22px rgba(11, 28, 48, 0.08);
+      text-decoration: none;
+    }
+    .preview-box iframe {
+      width: 250%;
+      height: 250%;
+      border: 0;
+      transform: scale(0.4);
+      transform-origin: top left;
+      pointer-events: none;
+      display: block;
+      background: #ffffff;
+    }
+    .preview-pill {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(11, 28, 48, 0.85);
+      color: #eaf1ff;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      backdrop-filter: blur(8px);
+    }
     .demo-card--lime {
       background: var(--lime);
       color: var(--lime-ink);
@@ -798,6 +834,10 @@
               <h3>Aurelia Jewellers</h3>
               <p>Scroll-driven luxury gold and diamond jewellery exhibition featuring a cinematic intro, interactive collection stages, rate &amp; weight savings schemes, and bridal consultation showcase.</p>
             </div>
+            <a class="preview-box" href="./aurea/" aria-label="Open Aurelia Jewellers live site">
+              <iframe src="./aurea/" title="Aurelia Jewellers live preview" loading="lazy" tabindex="-1"></iframe>
+              <span class="preview-pill">Live Preview &nearr;</span>
+            </a>
             <div class="card-foot">
               <span class="card-meta">Scroll Stage · High-Res WebP</span>
               <a class="card-btn" href="./aurea/">Open Live Site &nearr;</a>
@@ -810,6 +850,10 @@
               <h3>Calla Jewellery</h3>
               <p>Fine jewellery product showcase and digital storefront driven by smooth scroll choreography, 360-degree turn sequences, and editorial typography.</p>
             </div>
+            <a class="preview-box" href="./calla-jewellery-website/" aria-label="Open Calla Jewellery live site">
+              <iframe src="./calla-jewellery-website/" title="Calla Jewellery live preview" loading="lazy" tabindex="-1"></iframe>
+              <span class="preview-pill">Live Preview &nearr;</span>
+            </a>
             <div class="card-foot">
               <span class="card-meta">GSAP · Lenis · Interactive</span>
               <a class="card-btn" href="./calla-jewellery-website/">Open Live Site &nearr;</a>
