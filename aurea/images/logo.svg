@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 247 166" width="247" height="166">
+  <defs>
+    <radialGradient id="pearl" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fffdf9"/>
+      <stop offset="55%" stop-color="#f5efe3"/>
+      <stop offset="100%" stop-color="#e4d6bc"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3d98b"/>
+      <stop offset="45%" stop-color="#c89d3c"/>
+      <stop offset="100%" stop-color="#8b661c"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="123.5" cy="54" rx="40" ry="46" fill="url(#pearl)" stroke="url(#gold)" stroke-width="3"/>
+  <ellipse cx="123.5" cy="54" rx="35.5" ry="41.5" fill="none" stroke="url(#gold)" stroke-width="0.9" opacity="0.55"/>
+  <text x="123.5" y="65" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="33" font-weight="500" letter-spacing="1.5" fill="url(#gold)">AJ</text>
+  <text x="123.5" y="124" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="18.5" font-weight="500" letter-spacing="3.2" fill="url(#gold)">AURELIA JEWELLERS</text>
+  <line x1="28" y1="143" x2="78" y2="143" stroke="url(#gold)" stroke-width="1.2" opacity="0.8"/>
+  <text x="123.5" y="147" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="10.5" letter-spacing="3" fill="#9c772c">EST. 2010</text>
+  <line x1="169" y1="143" x2="219" y2="143" stroke="url(#gold)" stroke-width="1.2" opacity="0.8"/>
+</svg>
