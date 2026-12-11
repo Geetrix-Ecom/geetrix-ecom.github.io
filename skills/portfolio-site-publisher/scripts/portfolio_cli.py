@@ -178,7 +178,7 @@ def cmd_add_site(args: argparse.Namespace) -> None:
             f'                <a class="mini-site" href="./{html.escape(slug)}/">\n'
             f'                  <div>\n'
             f'                    <strong>{html.escape(args.title)}</strong>\n'
-            f'                    <small>/portfolio/{html.escape(slug)}/</small>\n'
+            f'                    <small>/{html.escape(slug)}/</small>\n'
             f'                  </div>\n'
             f'                  <span class="mini-arrow" aria-hidden="true">&nearr;</span>\n'
             f'                </a>'
